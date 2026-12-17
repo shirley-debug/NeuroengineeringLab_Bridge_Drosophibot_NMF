@@ -211,6 +211,8 @@ The A1 figures: `report/report_figures.py` draws the foot in the air (`Results-A
 
 All are written to `outputs/report_figures/` under the names `main.tex` uses. Copy them into Overleaf's `image/` folder.
 
+**Figures not in the report.** Where a report figure shows only some legs or joints, the same figure for every leg or joint is in `outputs/report_figures/not_in_report/`, named after the report figure it belongs to (list in `outputs/README.md`). For Part A: `Results-A1a_air_foot_paths_all_legs.png` and `Results-A2_solver_vs_fly_all_legs.png` (all six legs; the report shows the left legs), and `Results-A1b_designed_gait_walk_<leg>.png` (one per leg; the report shows the left hind). They are drawn by `report/report_figures.py --all-legs` and `report/part_a_walk_figure.py --all-legs`, which `run_all.sh figures` runs.
+
 | Report | File | Made by |
 |---|---|---|
 | Methods overview | `Methods-0_pipeline.png` | `report/figure_methods_pipeline.py` (diagram; script not in the GitHub copy) |

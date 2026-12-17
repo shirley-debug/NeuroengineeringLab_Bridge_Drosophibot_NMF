@@ -156,7 +156,11 @@ Choice: plan D on the stiffest setting. Part C starts from here. `servo_stiff_st
 bash shirley-testing/run_all.sh figures
 ```
 
-Writes every report figure into `outputs/report_figures/`, under the names `main.tex` uses. Copy them into Overleaf's `image/` folder (local copy: `report/report_latex/image/`). The Part B ones:
+Writes every report figure into `outputs/report_figures/`, under the names `main.tex` uses. Copy them into Overleaf's `image/` folder (local copy: `report/report_latex/image/`).
+
+**Figures not in the report.** Where a report figure shows only some legs or joints, the same figure for every leg or joint is in `outputs/report_figures/not_in_report/`, named after the report figure it belongs to (list in `outputs/README.md`). For Part B: `Results-B2_angle_copy_all_legs.png` (all six legs; the report shows the left legs) and `Results-B6d_stiffest_joints_<leg>.png` (one per leg; the report shows the right hind).
+
+The Part B figures:
 
 | Report | File | Made by (in `report/` unless noted) |
 |---|---|---|

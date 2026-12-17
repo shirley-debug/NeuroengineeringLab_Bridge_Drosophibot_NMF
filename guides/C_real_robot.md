@@ -197,6 +197,8 @@ Puts the final simulation next to the phone videos of the robot on the lab floor
 
 ## Report figures from Part C
 
+**Figures not in the report.** Where a report figure shows only some legs or joints, the same figure for every leg or joint is in `outputs/report_figures/not_in_report/`, named after the report figure it belongs to (list in `outputs/README.md`). For Part C: `Results-C3_sandpaper_all_joints.png` (all 22 servos on both floors; the report shows four) and `Results-C4_robot_vs_sim_<leg>.png` (one per leg, the whole walk; the report shows five joints from 12 to 28 s).
+
 | Report | File | Made by |
 |---|---|---|
 | Methods C, photos | `one-leg gain test.jpg`, `whole robot in air.jpg`, `robot walking on floor.jpg`, `Methods-C_sandpaper_setup.jpg` | Photos from the lab days (originals in `media/`, author's copy only) |
