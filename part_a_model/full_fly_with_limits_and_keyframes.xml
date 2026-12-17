@@ -1,0 +1,270 @@
+<mujoco model="full_fly">
+  <compiler angle="radian" meshdir="stls"/>
+  <option gravity="0 0 0"/>
+  <!-- No collisions at all: legs overlap each other (and their mounts, as
+       MuJoCo uses each mesh's convex hull), and we don't model that. To add
+       a floor later, give it and the tarsus tips contype/conaffinity="1". -->
+  <default>
+    <geom contype="0" conaffinity="0"/>
+  </default>
+  <asset>
+    <mesh name="torso_spine" file="Thorax_Hind_Mid_Combo_XSeries.stl" scale="0.001 0.001 0.001"/>
+<mesh name="torso_brace_bar" file="Thorax_Brace_Bar.stl" scale="0.001 0.001 0.001"/>
+<mesh name="torso_abdomen" file="Abdomen_v3.stl" scale="0.001 0.001 0.001"/>
+<mesh name="torso_nuc" file="Intel_NUC_Standin.stl" scale="0.001 0.001 0.001"/>
+<mesh name="torso_winch" file="Winch_Robot_Interface_v2.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid_thorax" file="Middle_Legs_Thorax_Attachment_XSeries.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid1_xm540" file="XM-540.N101.I101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid2_xm540" file="XM-540.N101.I101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid1_trochanter" file="Trochanter_XSeries.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid1_hn07_1" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid1_mx28_trf" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid1_femur" file="Femur.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid1_mx28_fti" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid1_hn07_2" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid1_hn07i_1" file="HN07-i101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid1_tibia" file="Tibia_Roomier.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid1_tarsus" file="Tarsus_Roomier.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid1_tarsus_tip" file="Plastic_Tarsus_Tip.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid2_trochanter" file="Trochanter_XSeries.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid2_hn07_1" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid2_mx28_trf" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid2_femur" file="Femur.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid2_mx28_fti" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid2_hn07_2" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid2_hn07i_1" file="HN07-i101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid2_tibia" file="Tibia_Roomier.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid2_tarsus" file="Tarsus_Roomier.stl" scale="0.001 0.001 0.001"/>
+<mesh name="mid2_tarsus_tip" file="Plastic_Tarsus_Tip.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind_thorax" file="Hind_Legs_Thorax_Attachment_Alt_XSeries.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind1_xm540" file="XM-540.N101.I101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind2_xm540" file="XM-540.N101.I101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind1_trochanter" file="Trochanter_XSeries.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind1_hn07_1" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind1_mx28_trf" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind1_femur" file="Femur.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind1_mx28_fti" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind1_hn07_2" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind1_hn07i_1" file="HN07-i101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind1_tibia" file="Tibia_Roomier.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind1_tarsus" file="Tarsus_Hind_Roomier.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind1_tarsus_tip" file="Plastic_Tarsus_Tip.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind2_trochanter" file="Trochanter_XSeries.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind2_hn07_1" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind2_mx28_trf" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind2_femur" file="Femur.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind2_mx28_fti" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind2_hn07_2" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind2_hn07i_1" file="HN07-i101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind2_tibia" file="Tibia_Roomier.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind2_tarsus" file="Tarsus_Hind_Roomier.stl" scale="0.001 0.001 0.001"/>
+<mesh name="hind2_tarsus_tip" file="Plastic_Tarsus_Tip.stl" scale="0.001 0.001 0.001"/>
+<mesh name="front_thorax" file="Thorax_Front.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_fr07" file="FR07-S101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_fr07" file="FR07-S101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_mx28_thc1" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_mx28_thc1" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_hn07_1" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_thc_bridge" file="ThC_Bridge.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_mx28_thc2" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_hn07_2" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_coxa" file="Front_Coxa_XSeries.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_xm540" file="XM-540.N101.I101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_trochanter" file="Trochanter_Front_XSeries.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_hn07_3" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_mx28_trf" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_femur" file="Front_Femur.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_mx28_fti" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_hn07i_1" file="HN07-i101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_hn07_4" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_tibia" file="Tibia_Front_Roomier.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_tarsus" file="Tarsus_Front_Roomier.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontL_tarsus_tip" file="Plastic_Tarsus_Tip.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_hn07_1" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_thc_bridge" file="ThC_Bridge.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_mx28_thc2" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_hn07_2" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_coxa" file="Front_Coxa_XSeries.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_xm540" file="XM-540.N101.I101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_trochanter" file="Trochanter_Front_XSeries.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_hn07_3" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_mx28_trf" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_femur" file="Front_Femur.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_mx28_fti" file="MX-28T_R.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_hn07i_1" file="HN07-i101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_hn07_4" file="HN07-N101.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_tibia" file="Tibia_Front_Roomier.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_tarsus" file="Tarsus_Front_Roomier.stl" scale="0.001 0.001 0.001"/>
+<mesh name="frontR_tarsus_tip" file="Plastic_Tarsus_Tip.stl" scale="0.001 0.001 0.001"/>
+  </asset>
+  <worldbody>
+    <light pos="0 0 0.3" dir="0 0 -1"/>
+    <body name="torso" pos="0.00000 0.04194 0.03626" quat="0.70711 0.70711 0.00000 0.00000">
+<geom type="mesh" mesh="torso_spine" pos="0.00000 0.00000 0.00000" quat="1.00000 0.00000 0.00000 0.00000"/>
+<geom type="mesh" mesh="torso_brace_bar" pos="0.00000 -0.01295 0.00344" quat="0.70711 0.00000 0.70711 0.00000"/>
+<geom type="mesh" mesh="torso_abdomen" pos="0.00000 -0.00725 0.16136" quat="-0.70711 0.00000 0.70711 0.00000"/>
+<geom type="mesh" mesh="torso_nuc" pos="0.00000 0.03350 0.29340" quat="0.70711 0.00000 0.70711 0.00000"/>
+<geom type="mesh" mesh="torso_winch" pos="0.00000 0.00225 0.08950" quat="1.00000 0.00000 0.00000 0.00000"/>
+<body name="mid_thorax_mount" pos="-0.01368 -0.01487 0.02684" quat="0.71396 0.04204 -0.64141 0.27764">
+<geom type="mesh" mesh="mid_thorax" pos="0.00000 0.00000 0.00000" quat="1.00000 -0.00000 -0.00000 0.00000"/>
+<geom type="mesh" mesh="mid1_xm540" pos="-0.00000 -0.00125 0.03615" quat="-0.70711 -0.00000 0.70711 0.00000"/>
+<geom type="mesh" mesh="mid2_xm540" pos="0.00209 -0.04212 -0.04485" quat="0.64739 -0.31847 0.61485 -0.31847"/>
+<body name="mid1_trochanter_link" pos="-0.02980 -0.00125 0.03615" quat="-0.70711 -0.00000 0.70711 0.00000">
+<joint limited="true" name="CTr_mid1" type="hinge" pos="0 0 0" axis="0 0 1" ref="-0.07229" range="-0.43633 1.39626"/>
+<geom type="mesh" mesh="mid1_trochanter" pos="0.02708 -0.00170 -0.02980" quat="0.99951 0.00000 0.00000 -0.03131"/>
+<geom type="mesh" mesh="mid1_hn07_1" pos="0.02940 -0.00206 -0.02980" quat="0.39330 0.58763 -0.39330 0.58763"/>
+<body name="mid1_femur_link" pos="0.02584 -0.00353 -0.02980" quat="-0.65910 -0.01453 0.70696 -0.25609">
+<joint limited="true" name="TrF_mid1" type="hinge" pos="0 0 0" axis="0 0 -1" ref="-0.34580" range="-2.09440 2.09440"/>
+<geom type="mesh" mesh="mid1_mx28_trf" pos="0.00000 0.00000 -0.02260" quat="1.00000 0.00000 0.00000 0.00000"/>
+<geom type="mesh" mesh="mid1_femur" pos="0.00000 -0.00400 -0.04316" quat="0.70711 -0.00000 0.70711 0.00000"/>
+<geom type="mesh" mesh="mid1_mx28_fti" pos="-0.00000 -0.00000 -0.10523" quat="-0.00000 0.70711 0.00000 0.70711"/>
+<body name="mid1_tibia_link" pos="0.02260 -0.00000 -0.10523" quat="-0.00000 0.70711 0.00000 0.70711">
+<joint limited="true" name="FTi_mid1" type="hinge" pos="0 0 0" axis="0 0 1" ref="0.39488" range="-0.78540 0.78540"/>
+<geom type="mesh" mesh="mid1_hn07_2" pos="0.00000 0.00000 -0.00385" quat="0.69404 0.69404 0.13532 0.13532"/>
+<geom type="mesh" mesh="mid1_hn07i_1" pos="0.00000 -0.00000 -0.04240" quat="-0.13208 0.13208 0.69466 -0.69466"/>
+<geom type="mesh" mesh="mid1_tibia" pos="0.00225 -0.00556 -0.02260" quat="0.55872 0.00000 -0.00000 0.82936"/>
+<geom type="mesh" mesh="mid1_tarsus" pos="-0.03962 0.09189 -0.02260" quat="-0.00000 0.19881 0.98004 0.00000"/>
+<geom type="mesh" mesh="mid1_tarsus_tip" pos="-0.11468 0.12365 -0.02260" quat="-0.07251 -0.61952 0.34087 0.70338"/>
+</body>
+</body>
+</body>
+<body name="mid2_trochanter_link" pos="0.03186 -0.04151 -0.04363" quat="0.64739 -0.31847 0.61485 -0.31847">
+<joint limited="true" name="CTr_mid2" type="hinge" pos="0 0 0" axis="0 0 1" ref="0.15007" range="-0.43633 1.39626"/>
+<geom type="mesh" mesh="mid2_trochanter" pos="0.02679 0.00430 -0.02980" quat="0.99683 -0.00000 -0.00000 0.07951"/>
+<geom type="mesh" mesh="mid2_hn07_1" pos="0.02913 0.00445 -0.02980" quat="0.32584 0.62756 -0.32584 0.62756"/>
+<body name="mid2_femur_link" pos="0.02598 0.00224 -0.02980" quat="0.70668 0.42660 -0.56393 -0.02450">
+<joint limited="true" name="TrF_mid2" type="hinge" pos="0 0 0" axis="0 0 -1" ref="0.68813" range="-2.09440 2.09440"/>
+<geom type="mesh" mesh="mid2_mx28_trf" pos="0.00000 0.00000 -0.02260" quat="1.00000 0.00000 -0.00000 -0.00000"/>
+<geom type="mesh" mesh="mid2_femur" pos="0.00000 -0.00400 -0.04316" quat="0.70711 -0.00000 0.70711 0.00000"/>
+<geom type="mesh" mesh="mid2_mx28_fti" pos="0.00000 0.00000 -0.10523" quat="-0.00000 0.70711 0.00000 0.70711"/>
+<body name="mid2_tibia_link" pos="0.02260 0.00000 -0.10523" quat="-0.00000 0.70711 0.00000 0.70711">
+<joint limited="true" name="FTi_mid2" type="hinge" pos="0 0 0" axis="0 0 1" ref="0.09988" range="-0.78540 0.78540"/>
+<geom type="mesh" mesh="mid2_hn07_2" pos="-0.00000 -0.00000 -0.00385" quat="0.70639 0.70639 0.03173 0.03173"/>
+<geom type="mesh" mesh="mid2_hn07i_1" pos="0.00000 0.00000 -0.04240" quat="-0.15906 0.15906 0.68898 -0.68898"/>
+<geom type="mesh" mesh="mid2_tibia" pos="0.00054 -0.00598 -0.02260" quat="0.67467 0.00000 -0.00000 0.73812"/>
+<geom type="mesh" mesh="mid2_tarsus" pos="-0.01116 0.09944 -0.02260" quat="0.00000 0.34084 0.94012 0.00000"/>
+<geom type="mesh" mesh="mid2_tarsus_tip" pos="-0.07372 0.15167 -0.02260" quat="0.70503 -0.49341 -0.50651 0.05416"/>
+</body>
+</body>
+</body>
+</body>
+<body name="hind_thorax_mount" pos="-0.02038 -0.00388 0.09227" quat="0.50648 -0.39475 0.75832 0.11228">
+<geom type="mesh" mesh="hind_thorax" pos="0.00000 0.00000 0.00000" quat="1.00000 0.00000 0.00000 0.00000"/>
+<geom type="mesh" mesh="hind1_xm540" pos="0.00000 -0.00237 -0.04239" quat="0.70711 0.00000 0.70711 0.00000"/>
+<geom type="mesh" mesh="hind2_xm540" pos="-0.01665 -0.07005 0.02217" quat="-0.35651 -0.50377 0.60443 0.50377"/>
+<body name="hind1_trochanter_link" pos="0.02980 -0.00237 -0.04239" quat="0.70711 0.00000 0.70711 0.00000">
+<joint limited="true" name="CTr_hind1" type="hinge" pos="0 0 0" axis="0 0 1" ref="-0.06365" range="-0.43633 1.01229"/>
+<geom type="mesh" mesh="hind1_trochanter" pos="0.02677 0.00442 -0.02980" quat="0.99665 0.00000 0.00000 0.08180"/>
+<geom type="mesh" mesh="hind1_hn07_1" pos="0.02911 0.00459 -0.02980" quat="0.32440 0.62830 -0.32440 0.62830"/>
+<body name="hind1_femur_link" pos="0.02597 0.00236 -0.02980" quat="-0.65172 -0.15372 0.69020 -0.27433">
+<joint limited="true" name="TrF_hind1" type="hinge" pos="0 0 0" axis="0 0 -1" ref="-0.15910" range="-2.09440 2.09440"/>
+<geom type="mesh" mesh="hind1_mx28_trf" pos="-0.00000 0.00000 -0.02260" quat="1.00000 -0.00000 0.00000 0.00000"/>
+<geom type="mesh" mesh="hind1_femur" pos="0.00000 -0.00400 -0.04316" quat="0.70711 -0.00000 0.70711 0.00000"/>
+<geom type="mesh" mesh="hind1_mx28_fti" pos="0.00000 -0.00000 -0.10523" quat="-0.00000 0.70711 0.00000 0.70711"/>
+<body name="hind1_tibia_link" pos="0.02260 -0.00000 -0.10523" quat="-0.00000 0.70711 0.00000 0.70711">
+<joint limited="true" name="FTi_hind1" type="hinge" pos="0 0 0" axis="0 0 1" ref="-0.34207" range="-1.06465 0.78540"/>
+<geom type="mesh" mesh="hind1_hn07_2" pos="-0.00000 -0.00000 -0.00385" quat="0.69723 0.69723 -0.11776 -0.11776"/>
+<geom type="mesh" mesh="hind1_hn07i_1" pos="0.00000 -0.00000 -0.04270" quat="0.37562 -0.37562 -0.59909 0.59909"/>
+<geom type="mesh" mesh="hind1_tibia" pos="-0.00197 -0.00567 -0.02260" quat="0.81499 0.00000 0.00000 0.57947"/>
+<geom type="mesh" mesh="hind1_tarsus" pos="0.03078 0.09522 -0.02260" quat="0.00000 0.53120 0.84725 -0.00000"/>
+<geom type="mesh" mesh="hind1_tarsus_tip" pos="-0.01387 0.18748 -0.02260" quat="-0.45679 0.64631 -0.28685 -0.53977"/>
+</body>
+</body>
+</body>
+<body name="hind2_trochanter_link" pos="-0.04462 -0.06260 0.01507" quat="-0.35651 -0.50377 0.60443 0.50377">
+<joint limited="true" name="CTr_hind2" type="hinge" pos="0 0 0" axis="0 0 1" ref="0.04352" range="-0.43633 1.01229"/>
+<geom type="mesh" mesh="hind2_trochanter" pos="0.02615 0.00726 -0.02980" quat="0.99085 0.00000 0.00000 0.13496"/>
+<geom type="mesh" mesh="hind2_hn07_1" pos="0.02845 0.00767 -0.02980" quat="0.29035 0.64474 -0.29035 0.64474"/>
+<body name="hind2_femur_link" pos="0.02557 0.00512 -0.02980" quat="0.70649 0.49030 -0.50951 -0.02945">
+<joint limited="true" name="TrF_hind2" type="hinge" pos="0 0 0" axis="0 0 -1" ref="0.79592" range="-2.09440 2.09440"/>
+<geom type="mesh" mesh="hind2_mx28_trf" pos="-0.00000 0.00000 -0.02260" quat="1.00000 -0.00000 0.00000 -0.00000"/>
+<geom type="mesh" mesh="hind2_femur" pos="0.00000 -0.00400 -0.04316" quat="0.70711 -0.00000 0.70711 -0.00000"/>
+<geom type="mesh" mesh="hind2_mx28_fti" pos="-0.00000 0.00000 -0.10523" quat="-0.00000 0.70711 -0.00000 0.70711"/>
+<body name="hind2_tibia_link" pos="0.02260 0.00000 -0.10523" quat="-0.00000 0.70711 -0.00000 0.70711">
+<joint limited="true" name="FTi_hind2" type="hinge" pos="0 0 0" axis="0 0 1" ref="-0.43982" range="-1.06465 0.78540"/>
+<geom type="mesh" mesh="hind2_hn07_2" pos="0.00000 0.00000 -0.00385" quat="0.69063 0.69063 -0.15174 -0.15174"/>
+<geom type="mesh" mesh="hind2_hn07i_1" pos="0.00000 0.00000 -0.04270" quat="0.40449 -0.40449 -0.57999 0.57999"/>
+<geom type="mesh" mesh="hind2_tibia" pos="-0.00252 -0.00545 -0.02260" quat="0.84238 -0.00000 0.00000 0.53889"/>
+<geom type="mesh" mesh="hind2_tarsus" pos="0.03994 0.09175 -0.02260" quat="0.00000 0.57203 0.82023 -0.00000"/>
+<geom type="mesh" mesh="hind2_tarsus_tip" pos="0.00452 0.18794 -0.02260" quat="0.02565 -0.26826 0.65425 0.70664"/>
+</body>
+</body>
+</body>
+</body>
+<body name="front_thorax_mount" pos="0.00000 0.01730 -0.06864" quat="-0.70711 0.00000 0.70711 0.00000">
+<geom type="mesh" mesh="front_thorax" pos="0.00000 0.00000 0.00000" quat="1.00000 0.00000 0.00000 0.00000"/>
+<geom type="mesh" mesh="frontL_fr07" pos="-0.00557 0.00225 0.02793" quat="1.00000 0.00000 0.00000 0.00000"/>
+<geom type="mesh" mesh="frontR_fr07" pos="-0.00563 0.00225 -0.02787" quat="1.00000 0.00000 0.00000 0.00000"/>
+<geom type="mesh" mesh="frontL_mx28_thc1" pos="-0.01357 0.02325 0.02793" quat="0.70711 0.00000 0.00000 0.70711"/>
+<geom type="mesh" mesh="frontR_mx28_thc1" pos="-0.01363 0.02325 -0.02787" quat="0.00000 0.70711 -0.70711 0.00000"/>
+<body name="frontL_thc_bridge_link" pos="-0.01357 0.02325 0.05053" quat="0.70711 0.00000 0.00000 0.70711">
+<joint limited="true" name="ThC1_frontL" type="hinge" pos="0 0 0" axis="0 0 1" ref="-0.41921" range="-2.09440 2.09440"/>
+<geom type="mesh" mesh="frontL_hn07_1" pos="-0.00000 0.00000 -0.00385" quat="0.68887 0.68887 -0.15954 -0.15954"/>
+<geom type="mesh" mesh="frontL_thc_bridge" pos="-0.00585 -0.01194 -0.00185" quat="-0.68887 0.68887 -0.15954 0.15954"/>
+<geom type="mesh" mesh="frontL_mx28_thc2" pos="-0.00000 0.00000 0.02112" quat="-0.68887 0.15954 0.68887 0.15954"/>
+<body name="frontL_coxa_link" pos="-0.02030 0.00994 0.02112" quat="-0.68887 0.15954 0.68887 0.15954">
+<joint limited="true" name="ThC3_frontL" type="hinge" pos="0 0 0" axis="0 0 1" ref="0.25506" range="-1.57080 1.57080"/>
+<geom type="mesh" mesh="frontL_hn07_2" pos="-0.00000 0.00000 -0.00385" quat="0.70617 0.70617 0.03641 0.03641"/>
+<geom type="mesh" mesh="frontL_coxa" pos="-0.00000 0.00000 -0.00285" quat="0.52508 -0.47359 -0.52508 -0.47359"/>
+<geom type="mesh" mesh="frontL_xm540" pos="-0.00000 0.00000 0.04965" quat="-0.03641 -0.03641 0.70617 0.70617"/>
+<body name="frontL_trochanter_link" pos="-0.00306 0.02964 0.04965" quat="-0.03641 -0.03641 0.70617 0.70617">
+<joint limited="true" name="CTr_frontL" type="hinge" pos="0 0 0" axis="0 0 1" ref="-1.03083" range="-0.75049 0.38397"/>
+<geom type="mesh" mesh="frontL_trochanter" pos="-0.01425 0.02028 -0.02980" quat="0.46101 -0.00000 0.00000 0.88739"/>
+<geom type="mesh" mesh="frontL_hn07_3" pos="-0.01541 0.02231 -0.02980" quat="-0.35939 0.60897 0.35939 0.60897"/>
+<body name="frontL_femur_link" pos="-0.01204 0.02045 -0.02980" quat="0.12053 0.66822 -0.23127 0.69676">
+<joint limited="true" name="TrF_frontL" type="hinge" pos="0 0 0" axis="0 0 -1" ref="0.02245" range="-2.09440 2.09440"/>
+<geom type="mesh" mesh="frontL_mx28_trf" pos="-0.00000 0.00000 -0.02260" quat="1.00000 0.00000 0.00000 -0.00000"/>
+<geom type="mesh" mesh="frontL_femur" pos="-0.00000 -0.00400 -0.04316" quat="0.70711 0.00000 0.70711 0.00000"/>
+<geom type="mesh" mesh="frontL_mx28_fti" pos="-0.00000 0.00000 -0.08485" quat="-0.00000 0.70711 -0.00000 0.70711"/>
+<body name="frontL_tibia_link" pos="0.02260 0.00000 -0.08485" quat="-0.00000 0.70711 -0.00000 0.70711">
+<joint limited="true" name="FTi_frontL" type="hinge" pos="0 0 0" axis="0 0 1" ref="-0.59923" range="-0.78540 0.78540"/>
+<geom type="mesh" mesh="frontL_hn07i_1" pos="-0.00000 -0.00000 -0.04240" quat="0.69766 -0.69766 -0.11520 0.11520"/>
+<geom type="mesh" mesh="frontL_hn07_4" pos="0.00000 -0.00000 -0.00385" quat="0.68864 0.68864 -0.16055 -0.16055"/>
+<geom type="mesh" mesh="frontL_tibia" pos="-0.00265 -0.00538 -0.02260" quat="0.84919 0.00000 0.00000 0.52808"/>
+<geom type="mesh" mesh="frontL_tarsus" pos="0.03343 0.07276 -0.02260" quat="-0.00000 0.58246 0.81286 0.00000"/>
+<geom type="mesh" mesh="frontL_tarsus_tip" pos="0.01687 0.12153 -0.02260" quat="0.62701 -0.48863 -0.51111 -0.32690"/>
+</body>
+</body>
+</body>
+</body>
+</body>
+<body name="frontR_thc_bridge_link" pos="-0.01363 0.02325 -0.05047" quat="0.00000 0.70711 -0.70711 0.00000">
+<joint limited="true" name="ThC1_frontR" type="hinge" pos="0 0 0" axis="0 0 1" ref="0.45720" range="-2.09440 2.09440"/>
+<geom type="mesh" mesh="frontR_hn07_1" pos="-0.00000 0.00000 -0.00385" quat="0.68563 0.68563 0.17296 0.17296"/>
+<geom type="mesh" mesh="frontR_thc_bridge" pos="0.00631 -0.01171 -0.00185" quat="-0.68563 0.68563 0.17296 -0.17296"/>
+<geom type="mesh" mesh="frontR_mx28_thc2" pos="-0.00000 0.00000 0.02112" quat="0.68563 -0.17296 0.68563 0.17296"/>
+<body name="frontR_coxa_link" pos="0.01990 0.01072 0.02112" quat="0.68563 -0.17296 0.68563 0.17296">
+<joint limited="true" name="ThC3_frontR" type="hinge" pos="0 0 0" axis="0 0 1" ref="-0.49775" range="-1.57080 1.57080"/>
+<geom type="mesh" mesh="frontR_hn07_2" pos="-0.00000 0.00000 -0.00385" quat="0.69401 0.69401 -0.13544 -0.13544"/>
+<geom type="mesh" mesh="frontR_coxa" pos="-0.00000 -0.00000 -0.00285" quat="-0.39497 0.58651 0.39497 0.58651"/>
+<geom type="mesh" mesh="frontR_xm540" pos="-0.00000 -0.00000 0.04965" quat="0.69401 0.69401 -0.13544 -0.13544"/>
+<body name="frontR_trochanter_link" pos="-0.01120 -0.02761 0.04965" quat="0.69401 0.69401 -0.13544 -0.13544">
+<joint limited="true" name="CTr_frontR" type="hinge" pos="0 0 0" axis="0 0 1" ref="-0.75803" range="-0.75049 0.38397"/>
+<geom type="mesh" mesh="frontR_trochanter" pos="-0.01946 0.01535 -0.02980" quat="0.32776 0.00000 0.00000 0.94476"/>
+<geom type="mesh" mesh="frontR_hn07_3" pos="-0.02115 0.01697 -0.02980" quat="-0.44372 0.55055 0.44372 0.55055"/>
+<body name="frontR_femur_link" pos="-0.01739 0.01615 -0.02980" quat="-0.11450 0.65752 -0.26012 0.69778">
+<joint limited="true" name="TrF_frontR" type="hinge" pos="0 0 0" axis="0 0 -1" ref="-0.66046" range="-2.09440 2.09440"/>
+<geom type="mesh" mesh="frontR_mx28_trf" pos="-0.00000 0.00000 -0.02260" quat="1.00000 -0.00000 0.00000 0.00000"/>
+<geom type="mesh" mesh="frontR_femur" pos="-0.00000 -0.00400 -0.04316" quat="0.70711 0.00000 0.70711 -0.00000"/>
+<geom type="mesh" mesh="frontR_mx28_fti" pos="-0.00000 0.00000 -0.08485" quat="0.00000 0.70711 -0.00000 0.70711"/>
+<body name="frontR_tibia_link" pos="0.02260 0.00000 -0.08485" quat="0.00000 0.70711 -0.00000 0.70711">
+<joint limited="true" name="FTi_frontR" type="hinge" pos="0 0 0" axis="0 0 1" ref="-0.13371" range="-0.78540 0.78540"/>
+<geom type="mesh" mesh="frontR_hn07i_1" pos="-0.00000 -0.00000 -0.04240" quat="-0.50098 0.50098 -0.49902 0.49902"/>
+<geom type="mesh" mesh="frontR_hn07_4" pos="-0.00000 -0.00000 -0.00385" quat="0.70711 0.70711 0.00138 0.00138"/>
+<geom type="mesh" mesh="frontR_tibia" pos="0.00002 -0.00600 -0.02260" quat="0.70572 -0.00000 0.00000 0.70849"/>
+<geom type="mesh" mesh="frontR_tarsus" pos="-0.00251 0.08003 -0.02260" quat="-0.00000 0.38088 0.92463 0.00000"/>
+<geom type="mesh" mesh="frontR_tarsus_tip" pos="-0.03907 0.11631 -0.02260" quat="-0.39351 -0.13988 0.69313 0.58750"/>
+</body>
+</body>
+</body>
+</body>
+</body>
+</body>
+</body>
+
+  </worldbody>
+  <keyframe>
+    <key name="measurement_zero" qpos="0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000"/>
+    <key name="range_midpoint" qpos="0.47997 0.00000 0.00000 0.47997 0.00000 0.00000 0.28798 0.00000 -0.13963 0.28798 0.00000 -0.13963 0.00000 0.00000 -0.18326 0.00000 0.00000 0.00000 0.00000 -0.18326 0.00000 0.00000"/>
+  </keyframe>
+</mujoco>

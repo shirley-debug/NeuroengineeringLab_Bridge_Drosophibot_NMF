@@ -1,0 +1,26 @@
+component,file,n_bodies,bbox_min_x_mm,bbox_min_y_mm,bbox_min_z_mm,bbox_max_x_mm,bbox_max_y_mm,bbox_max_z_mm,mass_g_UNRELIABLE,volume_mm3
+FR07-S101,FR07-S101.stl,5,-15.52,-0.02,-16.52,12.02,8.62,16.52,3.94,1458.2
+Plastic Tarsus Tip,Plastic_Tarsus_Tip.stl,1,-7.51,-7.51,-0.01,7.51,7.51,17.01,18.6,2369.0
+Abdomen v3,Abdomen_v3.stl,1,-79.51,-5.01,-57.51,203.55,14.01,57.51,122.68,159326.6
+Thorax Hind Mid Combo_XSeries,Thorax_Hind_Mid_Combo_XSeries.stl,1,-50.335,-2.26,-55.35,50.335,19.56,120.01,50.5,63131.0
+ThC Bridge,ThC_Bridge.stl,1,-19.06,-10.785,-25.01,19.06,0.01,25.01,8.18,10620.0
+Tarsus Roomier,Tarsus_Roomier.stl,1,-12.738,-13.01,-7.51,81.51,7.512,7.51,0.0,11638.3
+Winch Robot Interface v2,Winch_Robot_Interface_v2.stl,1,-18.513,-0.01,-19.01,18.513,39.51,19.01,5.7,7399.5
+XM-540.N101.I101,XM-540.N101.I101.stl,1,-16.76,-44.76,-24.51,16.76,13.76,29.81,664.03,84589.5
+Thorax Front,Thorax_Front.stl,1,-25.01,-2.26,-42.51,25.01,2.26,42.51,13.3,17276.8
+Trochanter Front_XSeries,Trochanter_Front_XSeries.stl,1,-29.16,-15.01,-30.01,5.525,15.01,30.01,8.88,11526.8
+Hind Legs Thorax Attachment Alt_XSeries,Hind_Legs_Thorax_Attachment_Alt_XSeries.stl,1,-41.854,-67.963,-34.31,25.02,25.019,54.443,47.46,61631.0
+Front Femur,Front_Femur.stl,1,-5.566,-12.71,-19.79,29.048,38.11,19.79,12.36,16045.5
+HN07-i101,HN07-i101.stl,9,-11.02,-3.07,-11.02,11.02,0.02,11.02,1.59,590.1
+Tibia Front Roomier,Tibia_Front_Roomier.stl,1,-0.01,-11.51,-25.01,80.79,11.51,25.01,10.39,13495.0
+Tarsus Front Roomier,Tarsus_Front_Roomier.stl,1,-12.738,-13.01,-7.51,51.51,7.512,7.51,0.0,7831.1
+Thorax Brace Bar,Thorax_Brace_Bar.stl,1,-0.01,-10.01,-15.01,96.74,28.01,15.01,11.25,14604.3
+Middle Legs Thorax Attachment_XSeries,Middle_Legs_Thorax_Attachment_XSeries.stl,1,-25.02,-67.506,-56.532,27.029,29.107,27.385,45.96,59689.2
+Femur,Femur.stl,1,-5.566,-14.234,-19.79,49.841,38.116,19.79,16.63,21594.8
+Tibia Roomier,Tibia_Roomier.stl,1,-0.01,-11.51,-25.01,100.79,11.51,25.01,12.61,16375.0
+MX-28T_R,MX-28T_R.stl,1,-17.81,-38.61,-19.26,17.81,12.014,22.61,339.57,43257.2
+HN07-N101,HN07-N101.stl,9,-11.02,-1.02,-11.02,11.02,4.87,11.02,2.13,787.1
+Intel NUC Standin,Intel_NUC_Standin.stl,1,-55.51,-26.76,-57.51,55.51,23.51,57.51,4705.3,599401.7
+Front Coxa_XSeries,Front_Coxa_XSeries.stl,1,-0.01,-21.51,-15.01,19.01,21.51,15.01,5.97,7750.4
+Tarsus Hind Roomier,Tarsus_Hind_Roomier.stl,1,-12.738,-13.01,-7.51,102.51,7.512,7.51,0.0,14301.7
+Trochanter_XSeries,Trochanter_XSeries.stl,1,-31.51,-15.01,-30.01,5.525,15.01,30.01,10.81,14044.6

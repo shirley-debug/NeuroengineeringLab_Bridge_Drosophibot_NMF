@@ -1,0 +1,16 @@
+# Left out of the GitHub copy (rsync --exclude-from=github_exclude.txt; see README, "Not in the GitHub copy")
+.git/
+media/
+outputs/videos/
+archive/
+report/report_latex/
+report/final_presentation/
+report/slide_figures.py
+outputs/slide_figures/
+report/figure_build_steps.py
+report/figure_methods_pipeline.py
+report/figure_pipeline.py
+part_a_model/Goldsmith - A framework for biomimetic robot design applied to.pdf
+__pycache__/
+*.pyc
+.DS_Store

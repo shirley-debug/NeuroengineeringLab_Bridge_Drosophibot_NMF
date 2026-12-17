@@ -1,0 +1,12 @@
+leg_group,joint,lower_limit_deg,upper_limit_deg,total_range_deg,soft_lower_deg,soft_upper_deg,source
+Hind Leg,CTr,-25,58,83,,,"hardware limit measured from the joint's zero (Goldsmith 2026-11-02); hard stop. The per-leg gait goes to 64.7"
+Hind Leg,TrF,-120.0,120.0,240.0,,,Table 4.1
+Hind Leg,FTi,-61,45,106,-45,45,"soft limit = hardware with the current tibia, +-45 (Goldsmith 2026-11-02: the tibia could be modified for more range). Enforced lower widened to -61 to cover the solver gaits (-56.6 uniform, -60.3 per-leg); going past -45 is printed as a warning"
+Middle Leg,CTr,-25,80,105,,,"hardware limit measured from the joint's zero (Goldsmith 2026-11-02); hard stop"
+Middle Leg,TrF,-120.0,120.0,240.0,,,Table 4.1
+Middle Leg,FTi,-45,45,90,-45,45,"soft limit = hardware with the current tibia (Goldsmith 2026-11-02); no gait goes past it, so enforced = soft"
+Front Leg,ThC1,-120.0,120.0,240.0,,,Table 4.1
+Front Leg,ThC3,-90.0,90.0,180.0,,,Table 4.1
+Front Leg,CTr,-43.0,22.0,65.0,,,Table 4.1
+Front Leg,TrF,-120.0,120.0,240.0,,,Table 4.1
+Front Leg,FTi,-45,45,90,-45,45,"soft limit = hardware with the current tibia (Goldsmith 2026-11-02); no gait goes past it, so enforced = soft"
