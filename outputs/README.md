@@ -40,7 +40,7 @@ The section names are the Results subsections. Some figure file names carry an o
 | C3 | Why these joints fail (zoomed views with stance and load) | `report_figures/Results-C3_failures.png` | — (the five joints that fail; all servos: row above) |
 | C4 | Robot vs simulation | `report_figures/Results-C4_robot_vs_sim.png` (five joints around 19 s) | `not_in_report/Results-C4_robot_vs_sim_<leg>.png`, one per leg, whole walk (the same for every robot run: `part_c_real_robot/logs/<run>_vs_sim_<leg>.png`) |
 | C4 | Floor friction and servo tests in simulation | `knee48/friction_test.csv`, `knee48/servo_options_test.csv` | yes |
-| C3, C4 | Video of the final walk: simulation, robot on the lab floor, robot on sandpaper (`part_c_real_robot/make_robot_video.py`) | `videos/robot_vs_sim_floor_sandpaper.mp4`, `videos/sim_final_walk.mp4` (not in the GitHub copy) | — |
+| C3, C4 | Video of the final walk, all 30× slower than the fly: NeuroMechFly replaying the fly, the simulated robot (flat floor, friction 1.0), the robot on the lab floor, the robot on sandpaper (`part_c_real_robot/make_robot_video.py`) | `videos/robot_vs_sim_floor_sandpaper.mp4`, `videos/nmf_fly_slow30.mp4`, `videos/sim_final_walk.mp4` (not in the GitHub copy) | — |
 
 ## Other folders
 

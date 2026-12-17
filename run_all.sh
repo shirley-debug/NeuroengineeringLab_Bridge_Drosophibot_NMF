@@ -71,7 +71,7 @@ run part_c_real_robot/friction_test.py             # C4: the robot's plan in sim
 run part_c_real_robot/servo_options_test.py        # C4: why servos stick (joint friction, weaker MX-28, grippier floor)
 run part_c_real_robot/failure_analysis.py          # Results C3: why different servos fail on each floor
 run part_c_real_robot/plot_failures.py             # Results C3: zoomed views of the joints that fail
-run part_c_real_robot/make_robot_video.py         # video: simulation, robot on the lab floor, robot on sandpaper (needs media/)
+run part_c_real_robot/make_robot_video.py         # video: NeuroMechFly, simulated robot, robot on the lab floor, robot on sandpaper (needs media/)
 run tools/motor_id_map.py                          # Methods C: the servo IDs on the robot model
 fi
 

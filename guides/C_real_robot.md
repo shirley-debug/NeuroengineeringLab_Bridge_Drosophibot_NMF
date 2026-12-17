@@ -193,7 +193,7 @@ Expected: robot 1.41° mean RMS against the simulation's 1.49° (scored the same
 .venv/bin/python shirley-testing/part_c_real_robot/make_robot_video.py
 ```
 
-Puts the final simulation next to the phone videos of the robot on the lab floor (2026-12-07) and on sandpaper (2026-12-14, walk 1), with a walk timer. The phone videos are lined up with the robot logs by their clocks, to within about 0.5 s (`VIDEO_START_S` in the script). Writes `outputs/videos/robot_vs_sim_floor_sandpaper.mp4` and `outputs/videos/sim_final_walk.mp4`. The phone videos are in `media/`, which is only in the author's copy, not on GitHub; without them the script prints a note and does nothing.
+Four panels side by side, all 30× slower than the fly and starting at the start of the fly clip, with a walk timer: NeuroMechFly replaying the fly recording (the same run as `scaled_fly_replay.py`'s "normal" one, only rendered at 1/30 of real time), the simulated robot with the robot's settings (on MuJoCo's flat floor, friction 1.0, which is not a model of the lab floor), and the phone videos of the robot on the lab floor (2026-12-07) and on sandpaper (2026-12-14, walk 1). The phone videos are lined up with the robot logs by their clocks, to within about 0.5 s (`VIDEO_START_S` in the script). Writes `outputs/videos/robot_vs_sim_floor_sandpaper.mp4`, and the two simulations alone, `nmf_fly_slow30.mp4` and `sim_final_walk.mp4`. The phone videos are in `media/`, which is only in the author's copy, not on GitHub; without them the script prints a note and does nothing.
 
 ## Report figures from Part C
 
@@ -226,7 +226,7 @@ Puts the final simulation next to the phone videos of the robot on the lab floor
 | 5 | `plot_failures.py` | Laptop | The floor and sandpaper logs, fly stance | `Results-C3_failures.png` |
 | 6 | `plot_robot_vs_sim.py` | Laptop | A floor log | Printed table, `<log>_vs_sim_<leg>.png`, report figure |
 | 6 | `friction_test.py`, `servo_options_test.py` | Laptop | The re-solved plan | `outputs/knee48/friction_test.csv`, `servo_options_test.csv` |
-| 7 | `make_robot_video.py` | Laptop | Simulation, `media/` videos | `outputs/videos/` |
+| 7 | `make_robot_video.py` | Laptop | NeuroMechFly, the simulated robot, `media/` videos | `outputs/videos/` |
 | – | `gains.json` | – | – | The kept XM540 gain (5000) |
 
 The final logs, and which report section each one gives, are listed in `part_c_real_robot/logs/README.md`:
